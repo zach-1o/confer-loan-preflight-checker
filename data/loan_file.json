@@ -1,0 +1,35 @@
+{
+  "loan_id": "LN-1042",
+  "documents": [
+    {
+      "type": "paystub",
+      "borrower": "A. Sharma",
+      "monthly_income": 5200,
+      "source_page": 2
+    },
+    {
+      "type": "W-2",
+      "borrower": "A. Sharma",
+      "annual_income": 62400,
+      "source_page": 5
+    },
+    {
+      "type": "bank_statement",
+      "borrower": "A. Sharma",
+      "monthly_income": 5200,
+      "source_page": 9
+    },
+    {
+      "type": "paystub",
+      "borrower": "A. Sharma",
+      "monthly_income": 4800,
+      "source_page": 12
+    }
+  ],
+  "required": [
+    "paystub",
+    "W-2",
+    "bank_statement",
+    "tax_return"
+  ]
+}
